@@ -1,0 +1,45 @@
+{% extends 'main.html'%}
+{% block contenu %}
+
+
+
+<style>
+  .form-ligne {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .form-ligne > div {
+    display: flex;
+    flex-direction: column;
+  }
+</style>
+<div class="row">
+<div class="col-md-6">
+   <div class="card card-body">
+
+
+<form action="" method="POST">
+    {% csrf_token %}
+    <div class="form-ligne">
+        <div>
+            <label for="{{ form.client.id_for_label }}">Client:</label>
+            {{ form.client }}
+        </div>
+        <div>
+            <label for="{{ form.produit.id_for_label }}">Produit:</label>
+            {{ form.produit }}
+        </div>
+        <div>
+            <label for="{{ form.status.id_for_label }}">Statut:</label>
+            {{ form.status }}
+        </div>
+    </div>
+    <br>
+    <input type="submit" value="Envoyer" >
+</form>
+</div>
+ </div>
+</div>
+{% endblock %}

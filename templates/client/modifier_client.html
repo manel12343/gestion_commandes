@@ -1,0 +1,15 @@
+{% extends 'main.html' %}
+{% block contenu %}
+<div class="row">
+  <div class="col-md-6">
+    <div class="card card-body">
+      <form method="POST">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <input class="btn btn-success" type="submit" value="Enregistrer">
+        <a class="btn btn-secondary" href="{% url 'client' client.id %}">Annuler</a>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

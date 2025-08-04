@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>python projet1</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="{% static 'css/main.css' %}">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+{% include 'base/navbar.html' %}
+
+<main class="flex-grow-1">
+    {% block contenu %}
+    {% endblock %}
+</main>
+
+<footer class="bg-dark text-white text-center py-3 mt-4 border-top">
+    <div class="container">
+        <p class="mb-1">&copy; 2025 - Tous droits réservés | Société XYZ</p>
+        <p class="mb-0 small">Développé en interne - Plateforme de gestion des commandes</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
